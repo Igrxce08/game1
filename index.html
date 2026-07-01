@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🎀 My Melody Coin Runner 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎀 My Melody Coin Runner 🎀</h1>
+
+    <div id="hud">
+        <div id="score">🏆 Score : 0</div>
+        <div id="coin">🪙 Coins : 0</div>
+        <div id="life">❤️❤️❤️</div>
+        <div id="timer">⏰ 60</div>
+    </div>
+
+    <div class="game-container">
+        <canvas id="gameCanvas" width="1200" height="500"></canvas>
+        
+        <div id="gameOver">
+            <h2>GAME OVER</h2>
+            <p id="finalScore"></p>
+            <button onclick="restartGame()">เล่นอีกครั้ง</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
